@@ -1,0 +1,19 @@
+{
+  "name": "alkern-ndr",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Alkern-NDR: ExtraHop RevealX detections, devices and incident reports with threat intel enrichment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alkern-projects/Alkern-NDR.git"
+  }
+}

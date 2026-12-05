@@ -1,0 +1,15 @@
+# Never commit real incident data
+reports/
+*.local.txt
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+certs/
+
+# Threat intel lookup cache (local only)
+cache/
+
+# Front end dependencies (web/)
+node_modules/
